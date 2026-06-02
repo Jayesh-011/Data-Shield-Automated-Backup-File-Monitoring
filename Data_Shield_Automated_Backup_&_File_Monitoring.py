@@ -2,7 +2,7 @@
 # Project        : Data Shield – Automated Backup & File Monitoring
 # Description    : Periodically backs up a source directory, copies only
 #                  new/updated files, zips the backup, and emails the report.
-# Author         : Mangesh Ashok Bedre
+# Author         : Jayesh Mahendra Patil
 # Date           : 14 February 2025
 ###############################################################
 
